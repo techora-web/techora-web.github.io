@@ -12,12 +12,13 @@ jobs:
         run: |
           set -e
           unzip -o techora-dist.zip
-          test -f dist/index.html
-          cp -a dist/. .
-          rm -rf dist techora-dist.zip
+          if [ -f dist/index.html ]; then
+            cp -a dist/. .
+            rm -rf dist
+          fi
+          rm -f techora-dist.zip
           test -f index.html
           ls -la
-          cat index.html
       - name: Commit extracted files
         run: |
           git config user.name "github-actions[bot]"
