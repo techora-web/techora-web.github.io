@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Sitemap: https://techora-web.github.io/sitemap.xml
 Sitemap: https://techora-web.github.io/sitemap-index.xml
