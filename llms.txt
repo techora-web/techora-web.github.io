@@ -1,0 +1,17 @@
+# Techora
+> Plain-language scam protection and simple technology help for older adults, families, caregivers and beginners in the USA, UK, Canada, Europe and Australia. Every guide gives the direct answer first, then step-by-step safe actions, warning signs, recovery steps and official reporting routes for the labelled country.
+
+## Start here
+- [All guides](https://techora-web.github.io/guides/): every Techora guide in one list
+- [Scam alerts](https://techora-web.github.io/category/scam-alerts/): fake emails, texts, calls and pop-ups explained
+- [Online safety](https://techora-web.github.io/category/online-safety/): passwords, two-factor authentication and account safety
+- [Money safety](https://techora-web.github.io/category/money-safety/): bank, payment and investment scam protection
+- [Family caregivers](https://techora-web.github.io/category/family-caregivers/): protecting elderly parents from scams
+
+## About
+- [About Techora](https://techora-web.github.io/about/)
+- [Editorial policy](https://techora-web.github.io/editorial-policy/)
+- [Fact-checking policy](https://techora-web.github.io/fact-checking-policy/)
+- [Corrections policy](https://techora-web.github.io/corrections-policy/)
+- [RSS feed](https://techora-web.github.io/rss.xml)
+- [Sitemap](https://techora-web.github.io/sitemap.xml)
