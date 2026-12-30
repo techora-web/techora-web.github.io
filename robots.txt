@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /pagefind/
+Disallow: /search/
 
 Sitemap: https://techora-web.github.io/sitemap.xml
