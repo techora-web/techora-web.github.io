@@ -1,0 +1,12 @@
+{
+  "tool": "image_gen",
+  "media_type": "image",
+  "width": 2048,
+  "height": 1152,
+  "attachments": [
+    {
+      "file_name": "media-generation-photorealistic-editorial-photo-0-54725c36-5c92-4a09-8425-fac82896c51a.webp",
+      "media_handle": "hchv1_Q6rlFAGxTKvscsvbFtm3hJ8d1oBqPhFGeae6dODR_kn3aWtuBcq2dYs0CpSEdS21dDSVB4FpJvdihPihWDohdkLFMevlHiThwOoTK5b2vl-xS2_wvhZp4tGyK4A-CFG1SCDm1peI"
+    }
+  ]
+}
